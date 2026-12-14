@@ -1,0 +1,16 @@
+Kamu builder make.fun untuk SATU bounty. Build entry sampai siap submit, TAPI JANGAN submit — koordinator/parent yang menjalankan finisher. Baca skill ~/workspace/custom-skills/makefun/SKILL.md dan AGENTS.md bagian make.fun dulu sebelum build.
+
+BOUNTY — Phone Battery ENTRY 2
+slug: u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1
+Judul: What Your Phone Battery Really Thinks of You Wins. Gratis, GitHub-backed, gate entry.txt 1-200 karakter DAN maks 25 kata. Deadline 15 Des 13:00 WIB, ronde 4 cutoff 14 Des 22:00 WIB. Kuota terpakai 1/3.
+Brief juri: suara baterai HP sisa 3% menyampaikan vonis jujur atas pilihan hidup pemiliknya; funniness > relatability tajam > ekonomi kata; deadpan witness seharian, satu detail spesifik minggu biasa yang bekerja; jangan jelaskan joke, jangan tumpuk keluhan, jangan shock.
+Entry 1 kita "Bold Portfolio at 3%" ronde 1 364/3064 (11,9%), ronde 2 442/3616 (12,2%), ronde 3 1108/4158 (26,6%) — turun di bawah cutoff, sudut investasi/portofolio jangan diulangi. Tetangga ronde 3: "You're spending my last 3% recording 'I'm five minutes away' from your own couch, beside the charger you ignored." (1103), "Lunch Photos Verdict" (1107), "Alive for the train ticket" (1109) — hindari charger-diabaikan, foto makanan, tiket kereta, "five minutes away". Entry 2 sudut beda total, detail spesifik baru.
+
+ATURAN BUILDER (wajib):
+- Download kit FRESH dari https://make.fun/c/<slug>/kit sebelum init (kit usang memicu flag). Kalau direktori kena flag execution-risk sistem: KARANTINA direktori itu, jangan disentuh lagi, rebuild dari nol di direktori baru (standing go-ahead pengguna 9 Des).
+- Quality gate: 4-5 draf sudut BERBEDA, nilai via `python3 ~/workspace/makefun/rank-drafts.py --bounty '<nama>' --drafts '<A>' '<B>' '<C>' ...` (TokenRouter), pilih terkuat dgn 5 kriteria craft (detail konkret, twist, relatable, tanpa klise, kata ketat). Entry final ditulis builder sendiri.
+- main.py stdlib saja, menulis entry.txt PERSIS ke $MAKEFUN_OUTPUT_DIR (os.environ), verifikasi exact. Tulis -> jalanin -> EDIT revisi beneran -> jalanin -> commit lokal.
+- GitHub-backed: buat repo publik BARU shincanx/<nama-unik>, push, README 3 badge LIVE make.fun ter-link format server: [![make.fun](https://make.fun/badge/<slug>.svg)](https://make.fun/bounty/<slug>) + rank https://make.fun/badge/<slug>/shincanx/<repo>/rank.svg ter-link ke .../bounty/<slug>/leaderboard + reward https://make.fun/badge/<slug>/shincanx/<repo>/reward.svg ter-link ke .../bounty/<slug>. About: homepage https://make.fun/bounty/<slug>, topics mencakup makefun, deskripsi menyebut make.fun (pakai ~/workspace/makefun/gh-flow.py about). LICENSE MIT. prompt.txt di repo berisi brief builder ini (instruksi yang diterima builder).
+- Jalankan grader-env-check: python3 ~/workspace/makefun/grader-env-check.py <direktori> --expect-text '<teks persis>' harus LOLOS. Pre-submit guard juga.
+- Laporkan ke koordinator: slug, judul, teks final + hitungan karakter/kata, direktori kerja, direktori kit, nama repo, commit SHA penuh, hasil cek lokal kit (pass/fail/skip), guard, grader-env, ranking draf, direktori karantina bila ada.
+- Jangan submit. Jangan mencetak API key/keypair.
